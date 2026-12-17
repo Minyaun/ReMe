@@ -52,7 +52,7 @@ editable 安装会让 [`plugins/beam`](../../plugins/beam/README_ZH.md) 下的�
 | --- | --- |
 | `dataset.beam_root` | BEAM 数据集根目录（`benchmark/beam/dataset/BEAM`）。 |
 | `dataset.chat_size` | 运行的变体：`100K` / `500K` / `1M` / `10M`。 |
-| `dataset.case_ids` | 指定 case（如 `["1","2"]`），空表示全部。 |
+| `dataset.case_ids` | 指定 case（如 `[1,2]` 或 `["1","2"]`），空表示全部。数字 ID 转为字符串；已有字符串 ID（包括前导零）保持不变。 |
 | `dataset.start_index` / `num_items` | case 分页（`num_items` 为 `0` 表示全部）。 |
 | `dataset.workspace_root` | case 工作区根目录（`benchmark/beam/workspaces/beam`）。 |
 | `evaluation.num_workers` | `0` = 自动，`1` = 串行，`>1` = 并行。 |

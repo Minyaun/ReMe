@@ -58,7 +58,7 @@ Model credentials use the environment variables declared by the shared benchmark
 | --- | --- |
 | `dataset.beam_root` | BEAM dataset root (`benchmark/beam/dataset/BEAM`). |
 | `dataset.chat_size` | Variant to run: `100K` / `500K` / `1M` / `10M`. |
-| `dataset.case_ids` | Specific cases (e.g. `["1","2"]`); empty = all cases. |
+| `dataset.case_ids` | Specific cases (e.g. `[1,2]` or `["1","2"]`); empty = all cases. Numeric IDs are converted to strings; existing string IDs, including leading zeros, are preserved. |
 | `dataset.start_index` / `num_items` | Case pagination (`num_items` `0` = all). |
 | `dataset.workspace_root` | Per-case workspace root (`benchmark/beam/workspaces/beam`). |
 | `evaluation.num_workers` | `0` = auto, `1` = sequential, `>1` = parallel. |

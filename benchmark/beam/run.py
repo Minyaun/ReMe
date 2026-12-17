@@ -601,7 +601,7 @@ def main(  # pylint: disable=too-many-statements
     beam_root = _PROJECT_ROOT / dataset_cfg.get("beam_root", "benchmark/beam/dataset/BEAM")
 
     # Determine which cases to run
-    case_ids = dataset_cfg.get("case_ids") or []
+    case_ids = [str(case_id) for case_id in (dataset_cfg.get("case_ids") or [])]
     if not case_ids:
         case_ids = get_available_cases(beam_root, chat_size)
 
